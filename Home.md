@@ -1,4 +1,4 @@
-✨ Welcome to the Ilojo Bar component wiki!
+✨ Welcome to the do-not-repeat-yourself-component-building-block wiki!
 
 🧭 Navigeer door deze wiki heen.
 - [👀 Analyse](https://github.com/JustinLung/do-not-repeat-yourself-component-building-block/wiki/%F0%9F%91%80-Analyse)
