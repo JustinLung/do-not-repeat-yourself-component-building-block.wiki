@@ -1,0 +1,1 @@
+Tijdens de bouwfase, heb ik ervoor gekozen om dit component uit te bouwen in Sveltekit. Sveltekit is een framework boven Svelte, waarbij SSR en SSG worden toegepast. 
