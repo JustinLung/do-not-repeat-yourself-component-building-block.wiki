@@ -11,6 +11,8 @@ Om een aantal designs te gaan genereren, heb ik gebruik gemaakt van een morpholo
 ## MVP
 Om te weten wanneer de card component goed genoeg is om te gebruiken, heb ik een MVP (most viable product) opgesteld. Hieronder staat de lijst: 
 
+- [ ] Accessible (a11y) 
+
 ## Definition of Done
 Voor de component heb ik ook een definition of done opgesteld. Hierbij wordt er duidelijk geschreven wanneer het component definitief klaar is. 
 
