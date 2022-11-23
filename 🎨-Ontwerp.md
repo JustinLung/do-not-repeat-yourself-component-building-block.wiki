@@ -9,3 +9,14 @@ Als eerst was ik begonnen met een aantal papieren schetsen.
 ## Figma Prototype
 Vervolgens heb ik van de papieren schetsen een aantal hi-fi schetsen ervan gemaakt.
 
+[Link](https://www.figma.com/file/eUDTa4QmbdlRcLym1YJyKP/Untitled?node-id=0%3A1&t=5NYZVLWcpSDlVs8h-1) naar prototype
+
+![card-component-design](https://user-images.githubusercontent.com/34651215/203541989-ce90fbbf-1420-4d72-ae04-fc947c84fff4.png)
+
+## Mijn Keuze
+Na het implementeren van alle schetsen in een hi-fi prototype, heb ik een keuze gemaakt. Hieronder zie je de keuze die ik heb gemaakt voor mijn component
+
+<img width="361" alt="Screenshot 2022-11-23 at 13 04 20" src="https://user-images.githubusercontent.com/34651215/203542468-828d2c09-7e09-49c1-ba2f-657a2007b754.png">
+gekozen om 
+
+Na de ontwerpfase, ben ik verder gegaan naar de bouwfase.
