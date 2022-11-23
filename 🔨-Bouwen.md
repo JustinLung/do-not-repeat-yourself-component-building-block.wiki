@@ -6,3 +6,5 @@ Hieronder worden er een aantal tools opgenoemd die ik heb gebruikt voor de appli
 - HTML
 - CSS
 - Typescript
+
+Na de bouwfase, ben ik verder gegaan naar de testfase.
