@@ -16,6 +16,8 @@ Vervolgens heb ik van de papieren schetsen een aantal hi-fi schetsen ervan gemaa
 ## Mijn Keuze
 Na het implementeren van alle schetsen in een hi-fi prototype, heb ik een keuze gemaakt. Hieronder zie je de keuze die ik heb gemaakt voor mijn component. De reden waarom ik voor deze 2 designs heb gekozen, is omdat er duidelijk wordt aangetoond, waar het verhaal over gaat, maar wordt ook de gehele image getoond, met een beetje context. 
 
+Nadat ik dit heb gezien, is het zelfs beter, om deze 2 components te combineren met elkaar, zodat de tags erbij ook wordt laten zien.
+
 <img width="361" alt="Screenshot 2022-11-23 at 13 04 20" src="https://user-images.githubusercontent.com/34651215/203542468-828d2c09-7e09-49c1-ba2f-657a2007b754.png">
 
 Na de ontwerpfase, ben ik verder gegaan naar de bouwfase.
