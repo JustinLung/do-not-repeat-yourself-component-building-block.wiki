@@ -14,9 +14,9 @@ Om te weten wanneer de card component goed genoeg is om te gebruiken, heb ik een
 ## Definition of Done
 Voor de component heb ik ook een definition of done opgesteld. Hierbij wordt er duidelijk geschreven wanneer het component definitief klaar is. 
 
-- [] Component is responsive
-- [] Component is getest
-- [] Component volgt de style van het project 
+- [ ] Component is responsive
+- [ ] Component is getest
+- [ ] Component volgt de style van het project 
 
 
 Na de analysefase, ben ik verder gegaan naar de ontwerpfase.
