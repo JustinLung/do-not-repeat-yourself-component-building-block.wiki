@@ -3,7 +3,7 @@ Tijdens de testfase heb ik een aantal dingen getest. Denk hierbij aan een Ligtho
 ## Lighthouse
 ### Desktop Before
 zonder enige perfomance optimalisatie heb ik een performance score van 88 gekregen. Dit kan natuurlijk omhoog.
-![Uploading Screenshot 2022-11-26 at 23.29.03.png…]()
+![Lighthouse Desktop Before](https://user-images.githubusercontent.com/34651215/204111215-a223d940-f335-4d08-9f2d-1571e59d9b9d.png)
 
 ### Desktop After
 
