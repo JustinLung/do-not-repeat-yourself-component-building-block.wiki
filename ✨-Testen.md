@@ -7,6 +7,6 @@ zonder enige perfomance optimalisatie heb ik een performance score van 88 gekreg
 
 ### Desktop After
 
-## Mobile Before
+### Mobile Before
 
-## Mobile After
+### Mobile After
