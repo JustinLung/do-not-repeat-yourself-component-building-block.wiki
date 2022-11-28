@@ -7,11 +7,12 @@ Met behulp van het gebruik maken van atomic design, heb ik de bestanden opgedeel
 De file structure van de card component ziet er als volgt uit:
 ![File Structure](https://user-images.githubusercontent.com/34651215/204111160-42faf5d3-ac40-4119-8697-7daeb5beda79.png)
 
-## Tools
+## Frameworks & Tooling
 Hieronder worden er een aantal tools opgenoemd die ik heb gebruikt voor de applicatie:
 - Vite
 - HTML
 - CSS
 - Typescript
+- Sveltekit
 
 Na de bouwfase, ben ik verder gegaan naar de testfase.
