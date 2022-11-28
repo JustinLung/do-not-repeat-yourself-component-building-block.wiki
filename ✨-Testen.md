@@ -8,6 +8,7 @@ zonder enige perfomance optimalisatie heb ik een performance score van 88 gekreg
 ### Desktop After
 
 ### Mobile Before
+![Lighthouse Mobile Before](https://user-images.githubusercontent.com/34651215/204227512-add42cb1-e6af-4037-bdd6-e809c12ef894.png)
 
 ### Mobile After
 
