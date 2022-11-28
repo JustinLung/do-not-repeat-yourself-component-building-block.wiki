@@ -13,3 +13,7 @@ zonder enige perfomance optimalisatie heb ik een performance score van 88 gekreg
 ### Mobile After
 
 ## Browser Test
+Sommige browsers kunnen errors bevatten aangezien zij bijvoorbeeld bepaalde css functies niet ondersteunen. Hierbij heb ik het component op een aantal browsers getest. Denk hierbij aan Safari en FireFox.
+
+### Resultaat
+Bij mijn component kwam eruit, dat de css functies die ik heb gebruikt goed worden ondersteund door deze 2 browsers. Hoewel ik alleen de nieuwste versies van de 2 browsers heb gebruikt, werken ze nog steeds prima.
